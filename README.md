@@ -1,13 +1,14 @@
 <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=Ahmed%20Mahfouz&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Software%20Engineer&descSize=22&descColor=FFFFFF&descAlignY=65" width="100%"/>
 
-<p align="center">
+<!-- <img src="https://i.pinimg.com/originals/e2/9c/75/e29c75880a73d8a049c09ceca6eaa666.gif" alt="Banner" width="100%" /> -->
+<!-- <img src="https://i.pinimg.com/1200x/d1/35/56/d13556ec053cffc2410a682ee33436d6.jpg" alt="Banner" width="100%" /> -->
+<img src="https://www.geeky-gadgets.com/wp-content/uploads/2024/02/How-to-use-GitHub-Copilot-AI-coding-assistant.webp" alt="Banner" width="100%" />
+
+<p align="right">
   <a href="https://komarev.com/ghpvc/?username=Ahmed-Ahmed-Mahfouz">
-    <img src="https://komarev.com/ghpvc/?username=Ahmed-Ahmed-Mahfouz&label=Profile%20views&color=00FFFF&style=flat-square" alt="Ahmed-Ahmed-Mahfouz's profile views" />
+    <img src="https://komarev.com/ghpvc/?username=Ahmed-Ahmed-Mahfouz&label=Profile%20views&color=9420a8&style=flat-square" alt="Ahmed-Ahmed-Mahfouz's profile views" />
   </a>
 </p>
-
-<!-- <img src="https://i.pinimg.com/originals/e2/9c/75/e29c75880a73d8a049c09ceca6eaa666.gif" alt="Banner" width="100%" /> -->
-<img src="https://i.pinimg.com/1200x/d1/35/56/d13556ec053cffc2410a682ee33436d6.jpg" alt="Banner" width="100%" />
 
 
 ## 📌 About Me
