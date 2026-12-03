@@ -6,7 +6,9 @@
   </a>
 </p>
 
-<img src="https://i.pinimg.com/originals/e2/9c/75/e29c75880a73d8a049c09ceca6eaa666.gif" alt="Banner" width="100%" />
+<!-- <img src="https://i.pinimg.com/originals/e2/9c/75/e29c75880a73d8a049c09ceca6eaa666.gif" alt="Banner" width="100%" /> -->
+<img src="https://i.pinimg.com/1200x/d1/35/56/d13556ec053cffc2410a682ee33436d6.jpg" alt="Banner" width="100%" />
+
 
 ## 📌 About Me
 - Hi, I'm Ahmed Mahfouz, a Full Stack Software Engineer passionate about building scalable, reliable, and user-focused applications.
